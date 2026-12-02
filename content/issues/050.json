@@ -1,200 +1,103 @@
 {
   "issue": {
     "number": "050",
-    "date": "September 30, 2026",
-    "weekday": "Wednesday",
+    "date": "November 15, 2026",
+    "weekday": "Sunday",
     "volume": "Vol. VII",
-    "weather": "Typhoon clearing, GTA inbound",
-    "location": "Worldwide",
-    "readTime": "24 min"
+    "subscribers": "3,412",
+    "weather": "4 days until Vice City",
+    "location": "Leonida",
+    "readTime": "15 min"
   },
   "ticker": [
     {
-      "tag": "COUNTDOWN",
-      "text": "GTA 6 is 50 days out — preloads and boxed codes arrive November 12"
+      "tag": "LAUNCH",
+      "text": "Grand Theft Auto VI arrives Thursday, November 19 on PS5 and Xbox Series X|S"
     },
     {
-      "tag": "EMBARGO",
-      "text": "Gears of War: E-Day reviews go live October 1 at 9 a.m. ET"
+      "tag": "LIVE",
+      "text": "GTA 6 preload is open now. Start your download before launch day"
     },
     {
-      "tag": "TGS",
-      "text": "Typhoon Dujuan cuts Tokyo Game Show short; Bill Skarsgård leads Kojima's Physint"
+      "tag": "CONFIRMED",
+      "text": "GTA 6 unlocks at midnight local time and needs up to 212 GB"
     },
     {
-      "tag": "DATED",
-      "text": "Final Fantasy VII Revelation launches April 8, 2027 — on every platform"
+      "tag": "WARNING",
+      "text": "There is no GTA 6 beta, early access or PC version. Every offer is a scam"
     },
     {
-      "tag": "SCORE",
-      "text": "Marvel's Wolverine settles at 78 on Metacritic"
-    },
-    {
-      "tag": "CORRECTION",
-      "text": "October 8 is the Kingdom Hearts Collection — Kingdom Hearts 4 is late 2027"
+      "tag": "DEALS",
+      "text": "Black Friday lands November 27, eight days after GTA 6. Our guide to real deals"
     }
   ],
   "lead": {
-    "kicker": "The October Issue",
-    "title": "October Is Gaming's Last Stand Before <em>GTA 6</em>",
-    "dek": "Gears of War: E-Day, Modern Warfare 4, Phantom Blade Zero, Castlevania, Hellraiser and a Switch 2 wave all land in a 29-day stretch. Every publisher wants out of the way before November 19. Here is every date that matters — and which two games we would actually buy.",
-    "author": "The Gamer Scene Editorial",
-    "role": "Editorial",
-    "initials": "GS",
-    "readTime": "6 min read",
-    "tag": "PREVIEW",
+    "kicker": "Launch Week",
+    "title": "Four Days to <em>Vice City</em>: The GTA 6 Launch Week Guide",
+    "dek": "Preload is live, editions are locked and the final questions are being answered. Everything you need to sort out before Grand Theft Auto VI arrives on Thursday, November 19.",
+    "author": "Romello Morris",
+    "role": "Editor-in-Chief",
+    "initials": "RM",
+    "readTime": "5 min read",
+    "tag": "UPDATE",
     "image": "/images/news/gta6-release.jpg",
-    "readLink": "/news/2026-09-30-october-2026-game-releases"
+    "readLink": "/news/2026-11-15-gta-6-launch-week-guide"
   },
   "tabs": [
-    {
-      "id": "scene",
-      "num": "01",
-      "label": "The Scene"
-    },
-    {
-      "id": "news",
-      "num": "02",
-      "label": "Dispatch"
-    },
-    {
-      "id": "reviews",
-      "num": "03",
-      "label": "Reviews"
-    },
-    {
-      "id": "calendar",
-      "num": "04",
-      "label": "Calendar"
-    },
-    {
-      "id": "discourse",
-      "num": "05",
-      "label": "Discourse"
-    }
+    { "id": "scene", "num": "01", "label": "The Scene" },
+    { "id": "news", "num": "02", "label": "Dispatch" },
+    { "id": "reviews", "num": "03", "label": "Reviews" },
+    { "id": "calendar", "num": "04", "label": "Calendar" },
+    { "id": "discourse", "num": "05", "label": "Discourse" }
   ],
   "poll": {
-    "question": "Which October release are you playing first?",
+    "question": "Where are you playing GTA 6 on launch day?",
     "options": [
-      {
-        "label": "Gears of War: E-Day",
-        "pct": 0
-      },
-      {
-        "label": "Call of Duty: Modern Warfare 4",
-        "pct": 0
-      },
-      {
-        "label": "Phantom Blade Zero",
-        "pct": 0
-      },
-      {
-        "label": "Castlevania: Belmont's Curse",
-        "pct": 0
-      },
-      {
-        "label": "Nothing — saving it all for GTA 6",
-        "pct": 0
-      }
+      { "label": "PS5", "pct": 0 },
+      { "label": "PS5 Pro", "pct": 0 },
+      { "label": "Xbox Series X", "pct": 0 },
+      { "label": "Xbox Series S", "pct": 0 },
+      { "label": "Waiting for PC", "pct": 0 }
     ],
     "total": "0",
-    "closes": "Closes October 9, 23:59 EDT"
+    "closes": "Closes November 26, 23:59 ET"
   },
   "calendar": [
     {
-      "day": "OCT",
-      "date": "2",
-      "title": "Ace Combat 8: Wings of Theve",
-      "sub": "Bandai Namco's first mainline Ace Combat since 2019",
-      "platform": "PS5 · XSX · PC"
-    },
-    {
-      "day": "OCT",
-      "date": "6",
-      "title": "Gears of War: E-Day",
-      "sub": "Game Pass day one · early access from Oct 2",
-      "platform": "XSX · PC"
-    },
-    {
-      "day": "OCT",
-      "date": "8",
-      "title": "Clive Barker's Hellraiser: Revival",
-      "sub": "First-person horror from Saber · $39.99",
-      "platform": "Multi"
-    },
-    {
-      "day": "OCT",
-      "date": "8",
-      "title": "Kingdom Hearts Collection [I~III]",
-      "sub": "The full saga, native on Switch 2",
-      "platform": "Multi"
-    },
-    {
-      "day": "OCT",
-      "date": "15",
-      "title": "Castlevania: Belmont's Curse",
-      "sub": "Konami's 40th-anniversary return",
-      "platform": "Multi"
-    },
-    {
-      "day": "OCT",
-      "date": "22",
-      "title": "Switch Sports Resort · FF Resonance",
-      "sub": "Nintendo's $529.99 Switch 2 bundle lands the same day",
-      "platform": "Switch 2 · Multi"
-    },
-    {
-      "day": "OCT",
-      "date": "23",
-      "title": "Call of Duty: Modern Warfare 4",
-      "sub": "Day-and-date on Switch 2",
-      "platform": "Multi"
-    },
-    {
-      "day": "OCT",
-      "date": "29",
-      "title": "Phantom Blade Zero",
-      "sub": "S-Game's kung fu action-RPG",
-      "platform": "PS5 · PC"
+      "day": "NOV",
+      "date": "19",
+      "title": "Grand Theft Auto VI",
+      "sub": "Standard $79.99 · Ultimate $99.99 · Preload live now",
+      "platform": "PS5 · Xbox"
     },
     {
       "day": "NOV",
-      "date": "12",
-      "title": "GTA 6 preload + boxed codes",
-      "sub": "Launch follows November 19",
-      "platform": "PS5 · XSX"
+      "date": "27",
+      "title": "Black Friday",
+      "sub": "Storage, consoles and bundles. Read the fine print",
+      "platform": "Multi"
+    },
+    {
+      "day": "NOV",
+      "date": "30",
+      "title": "Cyber Monday",
+      "sub": "Last big sale weekend before the holidays",
+      "platform": "Multi"
+    },
+    {
+      "day": "DEC",
+      "date": "TBA",
+      "title": "Zelda: Ocarina of Time Remake",
+      "sub": "Holiday 2026 window · no firm date yet",
+      "platform": "Switch 2"
     }
   ],
   "reactions": [
-    {
-      "glyph": "★",
-      "label": "Brilliant",
-      "count": 0,
-      "key": "brilliant"
-    },
-    {
-      "glyph": "◐",
-      "label": "Conflicted",
-      "count": 0,
-      "key": "conflicted"
-    },
-    {
-      "glyph": "▲",
-      "label": "Spot on",
-      "count": 0,
-      "key": "spoton"
-    },
-    {
-      "glyph": "✕",
-      "label": "Disagree",
-      "count": 0,
-      "key": "disagree"
-    },
-    {
-      "glyph": "♫",
-      "label": "Mood",
-      "count": 0,
-      "key": "mood"
-    }
-  ]
+    { "glyph": "★", "label": "Brilliant", "count": 0, "key": "brilliant" },
+    { "glyph": "◐", "label": "Conflicted", "count": 0, "key": "conflicted" },
+    { "glyph": "▲", "label": "Spot on", "count": 0, "key": "spoton" },
+    { "glyph": "✕", "label": "Disagree", "count": 0, "key": "disagree" },
+    { "glyph": "♫", "label": "Mood", "count": 0, "key": "mood" }
+  ],
+  "comments": []
 }
