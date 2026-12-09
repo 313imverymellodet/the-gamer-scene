@@ -7,16 +7,28 @@ const UTM_FIELDS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm
 
 export type SubscribeStatus = 'idle' | 'loading' | 'ok' | 'error'
 
+/** beehiiv magic subscribe link for TheGamerScene. `{{email}}` is replaced with the address. */
+const BEEHIIV_MAGIC_LINK =
+  'https://magic.beehiiv.com/v1/44aa55eb-a5b6-41e5-a5da-529910266eb6?email={{email}}'
+
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+const MAX_EMAIL_LENGTH = 254
+
+function buildMagicLink(email: string, utm: Record<string, string>): string {
+  const url = new URL(BEEHIIV_MAGIC_LINK.replace('{{email}}', encodeURIComponent(email)))
+  for (const [key, value] of Object.entries(utm)) url.searchParams.set(key, value)
+  return url.toString()
+}
+
 /**
  * Shared signup logic for every subscribe surface on the site.
  *
- * Two things it guarantees that individual forms kept getting wrong:
- * - UTM values present on the landing URL are carried through to beehiiv, so paid traffic can be
- *   attributed to *confirmed* subscribers rather than form submissions.
- * - The honeypot value is always sent, so the API can distinguish bots from people.
+ * Signups go through beehiiv's magic subscribe link, opened in a new tab. UTM values on the
+ * landing URL are appended to it so beehiiv can attribute the signup, and a filled honeypot
+ * never reaches beehiiv.
  *
- * `ok` means "beehiiv accepted the signup", NOT "this person is subscribed" — double opt-in means
- * they are not a subscriber until they click the confirmation link. Callers must say so.
+ * `ok` means "sent to beehiiv", NOT "this person is subscribed" — with double opt-in they are not
+ * a subscriber until they click the confirmation link. Callers must say so.
  */
 export function useSubscribe() {
   const [utm, setUtm] = useState<Record<string, string>>({})
@@ -36,30 +48,32 @@ export function useSubscribe() {
 
   const subscribe = useCallback(
     async (email: string, honeypot: string): Promise<boolean> => {
-      setStatus('loading')
       setMessage('')
-      try {
-        const res = await fetch('/api/subscribe', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ email, website: honeypot, ...utm }),
-        })
-        const json = (await res.json().catch(() => ({}))) as { error?: string }
-        if (res.ok) {
-          setStatus('ok')
-          // "submitted", never "confirmed" — beehiiv's webhook owns the confirmation event.
-          // utm_source only; the email address must never reach analytics.
-          track('newsletter_signup_submitted', { utm_source: utm.utm_source ?? 'direct' })
-          return true
-        }
+
+      // Honeypot: a human can't fill the hidden field. Look successful, but never reach beehiiv.
+      if (honeypot.trim() !== '') {
+        setStatus('ok')
+        return true
+      }
+
+      const clean = email.trim().toLowerCase()
+      if (clean.length > MAX_EMAIL_LENGTH || !EMAIL_PATTERN.test(clean)) {
         setStatus('error')
-        setMessage(json.error ?? 'Something went wrong. Please try again.')
-        return false
-      } catch {
-        setStatus('error')
-        setMessage('Could not connect. Please check your connection and try again.')
+        setMessage('Please enter a valid email address.')
         return false
       }
+
+      // Opened synchronously inside the submit handler, before any await, so browsers treat it
+      // as a user action and don't block the new tab.
+      const url = buildMagicLink(clean, utm)
+      const tab = window.open(url, '_blank', 'noopener')
+      if (!tab) window.location.assign(url)
+
+      setStatus('ok')
+      // "submitted", never "confirmed" — beehiiv owns the confirmation step.
+      // utm_source only; the email address must never reach analytics.
+      track('newsletter_signup_submitted', { utm_source: utm.utm_source ?? 'direct' })
+      return true
     },
     [utm]
   )
