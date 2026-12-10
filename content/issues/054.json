@@ -1,0 +1,204 @@
+{
+  "issue": {
+    "number": "054",
+    "date": "December 2, 2026",
+    "weekday": "Wednesday",
+    "volume": "Vol. VII",
+    "weather": "Awards season, clear skies",
+    "location": "Worldwide",
+    "readTime": "27 min"
+  },
+  "ticker": [
+    {
+      "tag": "PATCH",
+      "text": "GTA 6 Title Update 930.087.001 fixes stuck missions, weather and crashes"
+    },
+    {
+      "tag": "AWARDS",
+      "text": "The Game Awards is December 10. GTA 6 leads with eight nominations"
+    },
+    {
+      "tag": "STEAM",
+      "text": "Valve cancels February's Steam Next Fest. The next one is June 14–21"
+    },
+    {
+      "tag": "DATED",
+      "text": "Kirby and the World Beyond launches March 4, 2027 on Switch 2"
+    },
+    {
+      "tag": "FREE",
+      "text": "Path of Exile 2 goes free-to-play with its 1.0 launch on December 11"
+    },
+    {
+      "tag": "PS PLUS",
+      "text": "Tony Hawk's Pro Skater 3 + 4 leads December's Essential games"
+    }
+  ],
+  "lead": {
+    "kicker": "Awards Season",
+    "title": "Who Wins Game of the Year? <em>Our Game Awards Picks</em>",
+    "dek": "Grand Theft Auto VI leads with eight nominations, but Ocarina of Time, Resident Evil Requiem and Control Resonant aren't soft opponents. Our predictions for every major category, and the snubs The Game Awards will have to answer for on December 10.",
+    "author": "Romello Morris",
+    "role": "Editor-in-Chief",
+    "initials": "RM",
+    "readTime": "5 min read",
+    "tag": "PREVIEW",
+    "image": "/images/news/gta6-release.jpg",
+    "readLink": "/news/2026-12-02-game-awards-2026-predictions"
+  },
+  "tabs": [
+    {
+      "id": "scene",
+      "num": "01",
+      "label": "The Scene"
+    },
+    {
+      "id": "news",
+      "num": "02",
+      "label": "Dispatch"
+    },
+    {
+      "id": "reviews",
+      "num": "03",
+      "label": "Reviews"
+    },
+    {
+      "id": "calendar",
+      "num": "04",
+      "label": "Calendar"
+    },
+    {
+      "id": "discourse",
+      "num": "05",
+      "label": "Discourse"
+    }
+  ],
+  "poll": {
+    "question": "Which game should win Game of the Year at The Game Awards 2026?",
+    "options": [
+      {
+        "label": "Grand Theft Auto VI",
+        "pct": 0
+      },
+      {
+        "label": "The Legend of Zelda: Ocarina of Time",
+        "pct": 0
+      },
+      {
+        "label": "Resident Evil Requiem",
+        "pct": 0
+      },
+      {
+        "label": "Control Resonant",
+        "pct": 0
+      },
+      {
+        "label": "Phantom Blade Zero",
+        "pct": 0
+      },
+      {
+        "label": "007 First Light",
+        "pct": 0
+      }
+    ],
+    "total": "0",
+    "closes": "Closes December 9, 23:59 ET"
+  },
+  "calendar": [
+    {
+      "day": "DEC",
+      "date": "03",
+      "title": "Warhammer 40,000: Dawn of War IV",
+      "sub": "KING Art's RTS sequel, 8 a.m. PT on Steam",
+      "platform": "PC"
+    },
+    {
+      "day": "DEC",
+      "date": "03",
+      "title": "Dragon Quest Monsters: The Withered World",
+      "sub": "$59.99 on every platform",
+      "platform": "Multi"
+    },
+    {
+      "day": "DEC",
+      "date": "04",
+      "title": "Monster Hunter Wilds",
+      "sub": "Switch 2 port, game-key card",
+      "platform": "Switch 2"
+    },
+    {
+      "day": "DEC",
+      "date": "10",
+      "title": "Professor Layton and the New World of Steam",
+      "sub": "First mainline Layton since 2013",
+      "platform": "Switch 2 · Switch"
+    },
+    {
+      "day": "DEC",
+      "date": "10",
+      "title": "Attack on Titan 3",
+      "sub": "Bandai Namco, dated at TGS",
+      "platform": "Multi"
+    },
+    {
+      "day": "DEC",
+      "date": "10",
+      "title": "The Game Awards",
+      "sub": "GTA 6 leads with eight nominations",
+      "platform": "Awards"
+    },
+    {
+      "day": "DEC",
+      "date": "11",
+      "title": "Path of Exile 2 1.0",
+      "sub": "Leaves early access, goes free-to-play",
+      "platform": "PC · PS5 · XSX"
+    },
+    {
+      "day": "JAN",
+      "date": "04",
+      "title": "PS Plus December claim deadline",
+      "sub": "THPS 3 + 4, Xenoverse 2, Amnesia: The Bunker",
+      "platform": "PS5 · PS4"
+    },
+    {
+      "day": "JAN",
+      "date": "28",
+      "title": "Metroid Ravenous",
+      "sub": "New 2D Metroid",
+      "platform": "Switch 2"
+    }
+  ],
+  "reactions": [
+    {
+      "glyph": "★",
+      "label": "Brilliant",
+      "count": 0,
+      "key": "brilliant"
+    },
+    {
+      "glyph": "◐",
+      "label": "Conflicted",
+      "count": 0,
+      "key": "conflicted"
+    },
+    {
+      "glyph": "▲",
+      "label": "Spot on",
+      "count": 0,
+      "key": "spoton"
+    },
+    {
+      "glyph": "✕",
+      "label": "Disagree",
+      "count": 0,
+      "key": "disagree"
+    },
+    {
+      "glyph": "♫",
+      "label": "Mood",
+      "count": 0,
+      "key": "mood"
+    }
+  ]
+}
