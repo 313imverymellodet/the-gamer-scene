@@ -7,6 +7,8 @@ author: Romello Morris
 image:
 ---
 
+> **Update, December 10, 2026:** GTA 6 now has **nine** nominations. It was added to the fan-voted Players' Voice award when voting opened on November 30. Here's [how to watch tonight's show](/news/2026-12-10-game-awards-2026-how-to-watch-nominees).
+
 When The Game Awards revealed its 2026 nominees on Tuesday, one name stood out for an unusual reason. **Grand Theft Auto VI** picked up **eight nominations, including Game of the Year**, two days before anyone outside the review circle could buy it.
 
 That has [set off an argument among fans](https://www.levelup.com/en/news/gta-6-sparked-controversy-over-its-tga-2026-nominations-but-it-still-wont-be-able-to-surpass-one-of-the-best-games-of-the-decade/), even as nobody seriously disputes the game's quality.

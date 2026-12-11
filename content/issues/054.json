@@ -1,0 +1,166 @@
+{
+  "issue": {
+    "number": "054",
+    "date": "December 10, 2026",
+    "weekday": "Thursday",
+    "volume": "Vol. VII",
+    "weather": "Awards night",
+    "location": "Los Angeles",
+    "readTime": "23 min"
+  },
+  "ticker": [
+    {
+      "tag": "AWARDS",
+      "text": "The Game Awards airs tonight at 7:30 p.m. ET. GTA 6 leads with nine nominations"
+    },
+    {
+      "tag": "PATCH",
+      "text": "GTA 6's November 30 update lists 117 fixes. A December 8 patch fixes Fully Catered and autosave"
+    },
+    {
+      "tag": "SALES",
+      "text": "GTA 6's disc-free box is the biggest US physical launch since Tears of the Kingdom"
+    },
+    {
+      "tag": "ROCKSTAR",
+      "text": "Rockstar reportedly says its next game won't take another eight years"
+    },
+    {
+      "tag": "DISCS",
+      "text": "Sony's final deadline for new PS5 game discs: December 1, 2027"
+    },
+    {
+      "tag": "PS PLUS",
+      "text": "Astro Bot joins PS Plus Extra and Premium on December 15"
+    }
+  ],
+  "lead": {
+    "kicker": "Awards Night",
+    "title": "GTA 6 Goes for <em>Game of the Year</em>",
+    "dek": "The Game Awards airs tonight at 7:30 p.m. ET. GTA 6 leads with nine nominations, but Resident Evil Requiem, Control Resonant and a new Ocarina of Time stand in its way. Here's how to watch.",
+    "author": "Romello Morris",
+    "role": "Editor-in-Chief",
+    "initials": "RM",
+    "readTime": "4 min read",
+    "tag": "AWARDS",
+    "image": "/images/news/gta6-release.jpg",
+    "readLink": "/news/2026-12-10-game-awards-2026-how-to-watch-nominees"
+  },
+  "tabs": [
+    {
+      "id": "scene",
+      "num": "01",
+      "label": "The Scene"
+    },
+    {
+      "id": "news",
+      "num": "02",
+      "label": "Dispatch"
+    },
+    {
+      "id": "reviews",
+      "num": "03",
+      "label": "Reviews"
+    },
+    {
+      "id": "calendar",
+      "num": "04",
+      "label": "Calendar"
+    },
+    {
+      "id": "discourse",
+      "num": "05",
+      "label": "Discourse"
+    }
+  ],
+  "poll": {
+    "question": "Who should win Game of the Year?",
+    "options": [
+      {
+        "label": "Grand Theft Auto VI",
+        "pct": 0
+      },
+      {
+        "label": "Resident Evil Requiem",
+        "pct": 0
+      },
+      {
+        "label": "The Legend of Zelda: Ocarina of Time",
+        "pct": 0
+      },
+      {
+        "label": "Control Resonant",
+        "pct": 0
+      },
+      {
+        "label": "007 First Light or Phantom Blade Zero",
+        "pct": 0
+      }
+    ],
+    "total": "0",
+    "closes": "Closes December 24, 23:59 ET"
+  },
+  "calendar": [
+    {
+      "day": "DEC",
+      "date": "10",
+      "title": "The Game Awards",
+      "sub": "7:30 p.m. ET · GTA 6 up for nine awards",
+      "platform": "Awards"
+    },
+    {
+      "day": "DEC",
+      "date": "11",
+      "title": "GTA VI: Original Score",
+      "sub": "Justice's score album, reported release date",
+      "platform": "Music"
+    },
+    {
+      "day": "DEC",
+      "date": "14",
+      "title": "Lumines Arise",
+      "sub": "Camouflaj's first game as an indie studio",
+      "platform": "Quest 3"
+    },
+    {
+      "day": "DEC",
+      "date": "15",
+      "title": "Astro Bot on PS Plus",
+      "sub": "Extra and Premium Game Catalog",
+      "platform": "PS5"
+    }
+  ],
+  "reactions": [
+    {
+      "glyph": "★",
+      "label": "Brilliant",
+      "count": 0,
+      "key": "brilliant"
+    },
+    {
+      "glyph": "◐",
+      "label": "Conflicted",
+      "count": 0,
+      "key": "conflicted"
+    },
+    {
+      "glyph": "▲",
+      "label": "Spot on",
+      "count": 0,
+      "key": "spoton"
+    },
+    {
+      "glyph": "✕",
+      "label": "Disagree",
+      "count": 0,
+      "key": "disagree"
+    },
+    {
+      "glyph": "♫",
+      "label": "Mood",
+      "count": 0,
+      "key": "mood"
+    }
+  ],
+  "comments": []
+}
