@@ -1,0 +1,173 @@
+{
+  "issue": {
+    "number": "055",
+    "date": "December 22, 2026",
+    "weekday": "Tuesday",
+    "volume": "Vol. VII",
+    "weather": "Holiday break",
+    "location": "Leonida",
+    "readTime": "25 min"
+  },
+  "ticker": [
+    {
+      "tag": "AWARDS",
+      "text": "GTA 6 wins Game of the Year and eight of its nine nominations at The Game Awards"
+    },
+    {
+      "tag": "REVEALS",
+      "text": "Witcher 4 trailer, two BioShocks, God of War Laufey on May 20 and a KOTOR remake update"
+    },
+    {
+      "tag": "SALES",
+      "text": "Circana: US spending hit a November record of $7.14 billion, and GTA 6 is the biggest US launch ever"
+    },
+    {
+      "tag": "ROCKSTAR",
+      "text": "Rockstar explains GTA 6's ending and why there's no post-game"
+    },
+    {
+      "tag": "INDUSTRY",
+      "text": "EA and Saudi-owned Savvy Games Group will merge into a new company, Savvy Entertainment"
+    },
+    {
+      "tag": "REVIEWS",
+      "text": "New review analyses: GTA 6, Resident Evil Requiem and 007 First Light"
+    }
+  ],
+  "lead": {
+    "kicker": "The Winner",
+    "title": "GTA 6 Wins <em>Game of the Year</em>",
+    "dek": "Grand Theft Auto VI took Game of the Year and eight of its nine nominations at The Game Awards 2026. Zelda, Big Walk and Mina the Hollower kept it from a clean sweep. Here's every winner.",
+    "author": "Romello Morris",
+    "role": "Editor-in-Chief",
+    "initials": "RM",
+    "readTime": "5 min read",
+    "tag": "AWARDS",
+    "image": "/images/news/gta6-release.jpg",
+    "readLink": "/news/2026-12-22-game-awards-2026-winners-gta-6-game-of-the-year"
+  },
+  "tabs": [
+    {
+      "id": "scene",
+      "num": "01",
+      "label": "The Scene"
+    },
+    {
+      "id": "news",
+      "num": "02",
+      "label": "Dispatch"
+    },
+    {
+      "id": "reviews",
+      "num": "03",
+      "label": "Reviews"
+    },
+    {
+      "id": "calendar",
+      "num": "04",
+      "label": "Calendar"
+    },
+    {
+      "id": "discourse",
+      "num": "05",
+      "label": "Discourse"
+    }
+  ],
+  "poll": {
+    "question": "Did GTA 6 deserve Game of the Year?",
+    "options": [
+      {
+        "label": "Yes, easily",
+        "pct": 0
+      },
+      {
+        "label": "Yes, but it was closer than people think",
+        "pct": 0
+      },
+      {
+        "label": "No, Resident Evil Requiem",
+        "pct": 0
+      },
+      {
+        "label": "No, Ocarina of Time",
+        "pct": 0
+      },
+      {
+        "label": "No, something else",
+        "pct": 0
+      }
+    ],
+    "total": "0",
+    "closes": "Closes January 5, 23:59 ET"
+  },
+  "calendar": [
+    {
+      "day": "JAN",
+      "date": "08",
+      "title": "Marvel Rivals: Doctor Doom",
+      "sub": "Announced at The Game Awards",
+      "platform": "Multi"
+    },
+    {
+      "day": "JAN",
+      "date": "28",
+      "title": "Until Dawn 2",
+      "sub": "Announced at The Game Awards",
+      "platform": "Multi"
+    },
+    {
+      "day": "FEB",
+      "date": "04",
+      "title": "Metro 2039",
+      "sub": "Announced at The Game Awards",
+      "platform": "Multi"
+    },
+    {
+      "day": "MAR",
+      "date": "18",
+      "title": "The Duskbloods",
+      "sub": "FromSoftware · Switch 2 exclusive",
+      "platform": "Switch 2"
+    },
+    {
+      "day": "MAY",
+      "date": "20",
+      "title": "God of War Laufey",
+      "sub": "Kratos and Atreus return",
+      "platform": "PS5"
+    }
+  ],
+  "reactions": [
+    {
+      "glyph": "★",
+      "label": "Brilliant",
+      "count": 0,
+      "key": "brilliant"
+    },
+    {
+      "glyph": "◐",
+      "label": "Conflicted",
+      "count": 0,
+      "key": "conflicted"
+    },
+    {
+      "glyph": "▲",
+      "label": "Spot on",
+      "count": 0,
+      "key": "spoton"
+    },
+    {
+      "glyph": "✕",
+      "label": "Disagree",
+      "count": 0,
+      "key": "disagree"
+    },
+    {
+      "glyph": "♫",
+      "label": "Mood",
+      "count": 0,
+      "key": "mood"
+    }
+  ],
+  "comments": []
+}

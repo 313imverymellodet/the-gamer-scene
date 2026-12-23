@@ -8,7 +8,7 @@ hours: 22
 hot: true
 date: 2026-05-01
 author: Romello Morris
-issue: ["048", "050", "051", "052", "053", "054"]
+issue: ["048", "050", "051", "052", "053", "054", "055"]
 image: /images/reviews/saros.jpg
 ---
 
