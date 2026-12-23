@@ -3,6 +3,7 @@ import { Fraunces, Inter_Tight, JetBrains_Mono } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import Script from 'next/script'
 import './globals.css'
+import { SITE_URL } from '@/lib/site'
 
 const fraunces = Fraunces({
   subsets: ['latin'],
@@ -23,7 +24,7 @@ const jetbrainsMono = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://thegamerscene.news'),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: 'The Gamer Scene',
     template: '%s — The Gamer Scene',
@@ -34,7 +35,7 @@ export const metadata: Metadata = {
     description: 'An independent gaming publication. Reviews, news, and criticism published weekly.',
     type: 'website',
     siteName: 'The Gamer Scene',
-    url: 'https://thegamerscene.news',
+    url: SITE_URL,
   },
   twitter: {
     card: 'summary_large_image',

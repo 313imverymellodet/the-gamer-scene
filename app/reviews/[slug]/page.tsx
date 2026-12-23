@@ -13,6 +13,7 @@ import VideoPlayer from '@/components/VideoPlayer'
 import SiteHeader from '@/components/SiteHeader'
 import { formatLongDate, toIso } from '@/lib/date'
 import type { Metadata } from 'next'
+import { SITE_URL } from '@/lib/site'
 
 const MIN_PARAGRAPHS_FOR_CTA = 7
 
@@ -35,7 +36,7 @@ function countParagraphs(html: string): number {
   return (html.match(/<\/p>/g) ?? []).length
 }
 
-const BASE = 'https://thegamerscene.news'
+const BASE = SITE_URL
 
 export async function generateStaticParams() {
   return getAllReviewSlugs().map(slug => ({ slug }))
@@ -49,10 +50,11 @@ export async function generateMetadata({
   const { slug } = await params
   const review = getReviewBySlug(slug)
   if (!review) return {}
-  const base = 'https://thegamerscene.news'
+  const base = SITE_URL
   const isAnalysis = Boolean(review.analysis)
-  const pageTitle = isAnalysis ? review.title : `${review.title} Review` // template appends site name
-  const ogTitle   = isAnalysis ? review.title : `${review.title} Review — ${review.score}/10`
+  const hasReview = /\breview\b/i.test(review.title)
+  const pageTitle = isAnalysis || hasReview ? review.title : `${review.title} Review` // template appends site name
+  const ogTitle   = isAnalysis ? review.title : `${hasReview ? review.title : `${review.title} Review`} — ${review.score}/10`
   return {
     title: pageTitle,
     description: review.pull,

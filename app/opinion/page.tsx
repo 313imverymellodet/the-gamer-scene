@@ -2,8 +2,9 @@ import Link from 'next/link'
 import { getAllOpinionItems } from '@/lib/content'
 import SiteHeader from '@/components/SiteHeader'
 import type { Metadata } from 'next'
+import { SITE_URL } from '@/lib/site'
 
-const BASE = 'https://thegamerscene.news'
+const BASE = SITE_URL
 
 export const metadata: Metadata = {
   title: 'Opinion — The Gamer Scene',

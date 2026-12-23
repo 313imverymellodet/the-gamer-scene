@@ -579,9 +579,8 @@ function Footer({ data }: { data: IssueData }) {
           <h4>Archive</h4>
           <ul>
             <li><Link href="/issues">All Issues</Link></li>
-            <li><a href="/issues">Issues 2026</a></li>
-            <li><a href="/issues">Issues 2025</a></li>
-            <li><a href="/issues">Best of 2024</a></li>
+            <li><Link href="/reviews">Reviews</Link></li>
+            <li><Link href="/gta-6">GTA 6 Hub</Link></li>
           </ul>
         </div>
         <div>

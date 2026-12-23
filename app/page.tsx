@@ -5,7 +5,8 @@ import IssuePage from '@/components/IssuePage'
 export async function generateMetadata(): Promise<Metadata> {
   const data = await getLatestIssue()
   return {
-    title: `Issue ${data.issue.number} — ${data.issue.date}`,
+    title: { absolute: `The Gamer Scene — Issue ${data.issue.number}: ${data.lead.title.replace(/<[^>]+>/g, '')}` },
+    alternates: { canonical: '/' },
     description: data.lead.dek,
     openGraph: {
       title: `The Gamer Scene — Issue ${data.issue.number}`,

@@ -1,8 +1,9 @@
 import { MetadataRoute } from 'next'
 import { getAllContentMeta, getAllIssueSlugs } from '@/lib/content'
 import { parseContentDate } from '@/lib/date'
+import { SITE_URL } from '@/lib/site'
 
-const base = 'https://thegamerscene.news'
+const base = SITE_URL
 
 // lastModified reflects each page's real publication date rather than the
 // build time — a lastmod that changes on every deploy teaches crawlers to

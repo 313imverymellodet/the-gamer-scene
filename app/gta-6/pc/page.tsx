@@ -7,8 +7,9 @@ import {
   gta6Body as body, GTA6_DISCLAIMER,
   type StatusKind,
 } from '@/components/Gta6Ui'
+import { SITE_URL } from '@/lib/site'
 
-const BASE = 'https://thegamerscene.news'
+const BASE = SITE_URL
 const URL = `${BASE}/gta-6/pc`
 const LAST_VERIFIED = 'November 18, 2026'
 const MODIFIED_ISO = '2026-11-18T12:00:00Z'

@@ -66,8 +66,12 @@ export function useSubscribe() {
       // Opened synchronously inside the submit handler, before any await, so browsers treat it
       // as a user action and don't block the new tab.
       const url = buildMagicLink(clean, utm)
-      const tab = window.open(url, '_blank', 'noopener')
-      if (!tab) window.location.assign(url)
+      // Don't pass the 'noopener' feature: window.open then always returns null, which made the
+      // fallback below fire too and send the reader to beehiiv in both tabs. Cut the opener link
+      // manually instead.
+      const tab = window.open(url, '_blank')
+      if (tab) tab.opener = null
+      else window.location.assign(url)
 
       setStatus('ok')
       // "submitted", never "confirmed" — beehiiv owns the confirmation step.

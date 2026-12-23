@@ -7,8 +7,9 @@ import {
   Status, SectionHead, TrustModule, Gta6Breadcrumbs,
   gta6Body as body, GTA6_DISCLAIMER,
 } from '@/components/Gta6Ui'
+import { SITE_URL } from '@/lib/site'
 
-const BASE = 'https://thegamerscene.news'
+const BASE = SITE_URL
 const URL = `${BASE}/gta-6/release-date`
 const LAST_VERIFIED = 'November 18, 2026'
 

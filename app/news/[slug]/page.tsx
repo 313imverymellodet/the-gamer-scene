@@ -12,6 +12,7 @@ import InlineSubscribeCTA from '@/components/InlineSubscribeCTA'
 import VideoPlayer from '@/components/VideoPlayer'
 import SiteHeader from '@/components/SiteHeader'
 import type { Metadata } from 'next'
+import { SITE_URL } from '@/lib/site'
 
 const MIN_PARAGRAPHS_FOR_CTA = 7
 
@@ -35,7 +36,7 @@ function countParagraphs(html: string): number {
   return (html.match(/<\/p>/g) ?? []).length
 }
 
-const BASE = 'https://thegamerscene.news'
+const BASE = SITE_URL
 
 export async function generateStaticParams() {
   return getAllNewsSlugs().map(slug => ({ slug }))
@@ -49,7 +50,7 @@ export async function generateMetadata({
   const { slug } = await params
   const item = getNewsItemBySlug(slug)
   if (!item) return {}
-  const base = 'https://thegamerscene.news'
+  const base = SITE_URL
   return {
     title: item.title, // layout template appends " — The Gamer Scene"
     description: item.blurb,
@@ -119,7 +120,9 @@ export default async function NewsArticlePage({
     dateModified: isoDate,
     url: `${BASE}/news/${slug}`,
     image: item.image ? `${BASE}${item.image}` : `${BASE}/news/${slug}/opengraph-image`,
-    author: { '@type': 'Organization', name: 'The Gamer Scene', url: BASE },
+    author: item.author
+      ? { '@type': 'Person', name: item.author }
+      : { '@type': 'Organization', name: 'The Gamer Scene', url: BASE },
     publisher: {
       '@type': 'Organization',
       name: 'The Gamer Scene',

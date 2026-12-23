@@ -12,8 +12,9 @@ import InlineSubscribeCTA from '@/components/InlineSubscribeCTA'
 import VideoPlayer from '@/components/VideoPlayer'
 import SiteHeader from '@/components/SiteHeader'
 import type { Metadata } from 'next'
+import { SITE_URL } from '@/lib/site'
 
-const BASE = 'https://thegamerscene.news'
+const BASE = SITE_URL
 const MIN_PARAGRAPHS_FOR_CTA = 7
 
 function injectMidArticleCTA(html: string, afterParagraph = 4): { before: string; after: string } {
