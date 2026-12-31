@@ -2,9 +2,10 @@
 
 import { useState } from 'react'
 import { useSubscribe } from '@/lib/useSubscribe'
+import StudioPromo from '@/components/StudioPromo'
 
-export default function InlineSubscribeCTA() {
-  const { status, message, subscribe, notifyStarted } = useSubscribe()
+export default function InlineSubscribeCTA({ placement }: { placement: 'article_middle' | 'article_end' }) {
+  const { status, message, subscribe, notifyStarted } = useSubscribe(placement)
   const [email, setEmail] = useState('')
   const [honeypot, setHoneypot] = useState('')
 
@@ -29,6 +30,7 @@ export default function InlineSubscribeCTA() {
         // Double opt-in: they are not subscribed until they confirm. Never claim otherwise.
         <div className="inline-cta-success">
           ✓ Check your inbox to confirm your subscription.
+          <StudioPromo placement="article_signup" />
         </div>
       ) : (
         <form className="inline-cta-form" onSubmit={handleSubmit} noValidate>

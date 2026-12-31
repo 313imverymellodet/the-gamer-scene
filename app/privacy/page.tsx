@@ -80,7 +80,7 @@ export default function PrivacyPage() {
           borderBottom: '1px solid var(--rule)',
           paddingBottom: '20px',
         }}>
-          Last updated: April 21, 2026
+          Last updated: December 30, 2026
         </p>
 
         <div className="article-body" style={{ fontFamily: 'var(--serif)', fontSize: '1rem', lineHeight: 1.75 }}>
@@ -93,7 +93,7 @@ export default function PrivacyPage() {
           <p>When you visit our site, certain information is collected automatically through third-party services:</p>
           <ul>
             <li><strong>Google Analytics (GA4)</strong> — collects anonymized data including pages visited, time on site, device type, and general geographic location. This data is used to understand how readers use the site. IP addresses are anonymized.</li>
-            <li><strong>Vercel Analytics</strong> — collects performance data such as page load times and Core Web Vitals. No personally identifiable information is stored.</li>
+            <li><strong>Vercel Analytics</strong> — counts page views and newsletter form steps (opened, submitted), without cookies. No personally identifiable information is stored, and your email address is never sent to it.</li>
             <li><strong>Google AdSense &amp; Ezoic</strong> — our advertising partners may use cookies to serve relevant ads based on your browsing behavior. See the Advertising section below for more detail.</li>
           </ul>
 
@@ -106,7 +106,7 @@ export default function PrivacyPage() {
           <h2>Cookies</h2>
           <p>We use cookies for the following purposes:</p>
           <ul>
-            <li><strong>Functionality</strong> — storing your reading preferences (e.g., tab state) in localStorage. No personal data is stored.</li>
+            <li><strong>Functionality</strong> — storing your reading preferences (e.g., tab state) in localStorage, and which link brought you here in sessionStorage until you close the tab. No personal data is stored.</li>
             <li><strong>Analytics</strong> — Google Analytics uses cookies to distinguish unique visits.</li>
             <li><strong>Advertising</strong> — AdSense and Ezoic use cookies to serve and measure ads. You can opt out via the Google Ad Settings page or your browser's cookie controls.</li>
             <li><strong>Consent management</strong> — Ezoic's GatekeeperConsent CMP manages cookie consent in applicable jurisdictions.</li>

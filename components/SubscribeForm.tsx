@@ -6,7 +6,7 @@ import { useSubscribe } from '@/lib/useSubscribe'
 
 export default function SubscribeForm() {
   const router = useRouter()
-  const { status, message, subscribe, notifyStarted } = useSubscribe()
+  const { status, message, subscribe, notifyStarted } = useSubscribe('subscribe_page')
   const [email, setEmail] = useState('')
   const [honeypot, setHoneypot] = useState('')
 

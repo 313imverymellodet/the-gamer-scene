@@ -2,8 +2,10 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { track } from '@/lib/analytics'
+import { readUtm } from '@/lib/attribution'
 
-const UTM_FIELDS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'] as const
+/** Where on the site a signup form sits. */
+export type SubscribePlacement = 'subscribe_page' | 'article_middle' | 'article_end' | 'home_banner'
 
 export type SubscribeStatus = 'idle' | 'loading' | 'ok' | 'error'
 
@@ -30,20 +32,14 @@ function buildMagicLink(email: string, utm: Record<string, string>): string {
  * `ok` means "sent to beehiiv", NOT "this person is subscribed" — with double opt-in they are not
  * a subscriber until they click the confirmation link. Callers must say so.
  */
-export function useSubscribe() {
+export function useSubscribe(placement: SubscribePlacement) {
   const [utm, setUtm] = useState<Record<string, string>>({})
   const [status, setStatus] = useState<SubscribeStatus>('idle')
   const [message, setMessage] = useState('')
   const startedRef = useRef(false)
 
   useEffect(() => {
-    const params = new URLSearchParams(window.location.search)
-    const found: Record<string, string> = {}
-    for (const field of UTM_FIELDS) {
-      const value = params.get(field)
-      if (value) found[field] = value
-    }
-    setUtm(found)
+    setUtm(readUtm())
   }, [])
 
   const subscribe = useCallback(
@@ -76,18 +72,18 @@ export function useSubscribe() {
       setStatus('ok')
       // "submitted", never "confirmed" — beehiiv owns the confirmation step.
       // utm_source only; the email address must never reach analytics.
-      track('newsletter_signup_submitted', { utm_source: utm.utm_source ?? 'direct' })
+      track('newsletter_signup_submitted', { utm_source: utm.utm_source ?? 'direct', placement })
       return true
     },
-    [utm]
+    [utm, placement]
   )
 
   /** Call when the visitor first interacts with the field. Fires at most once per mount. */
   const notifyStarted = useCallback(() => {
     if (startedRef.current) return
     startedRef.current = true
-    track('newsletter_signup_started', { utm_source: utm.utm_source ?? 'direct' })
-  }, [utm])
+    track('newsletter_signup_started', { utm_source: utm.utm_source ?? 'direct', placement })
+  }, [utm, placement])
 
   return { status, message, subscribe, notifyStarted, utm }
 }

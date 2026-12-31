@@ -4,6 +4,7 @@ import { Analytics } from '@vercel/analytics/next'
 import Script from 'next/script'
 import './globals.css'
 import { SITE_URL } from '@/lib/site'
+import CaptureUtm from '@/components/CaptureUtm'
 
 const fraunces = Fraunces({
   subsets: ['latin'],
@@ -90,6 +91,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
       </head>
       <body data-theme="newsprint">
+        <CaptureUtm />
         {children}
         <Analytics />
         {/* Google Analytics */}

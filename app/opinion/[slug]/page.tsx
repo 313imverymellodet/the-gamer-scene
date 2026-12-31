@@ -231,7 +231,7 @@ export default async function OpinionPage({
             marginTop: piece.image ? '0' : '28px',
           }}
         />
-        {bodyAfter && <InlineSubscribeCTA />}
+        {bodyAfter && <InlineSubscribeCTA placement="article_middle" />}
         {bodyAfter && (
           <div
             className="article-body opinion-body"
@@ -239,6 +239,9 @@ export default async function OpinionPage({
             style={{ fontFamily: 'var(--serif)', fontSize: '1.05rem', lineHeight: 1.75, color: 'var(--ink)' }}
           />
         )}
+
+        {/* Short pieces have no form in the middle, so they get one at the end. */}
+        {!bodyAfter && <InlineSubscribeCTA placement="article_end" />}
 
         <RelatedArticles items={related} heading="More From The Gamer Scene" />
         <ArticleComments issueContext={slug} />

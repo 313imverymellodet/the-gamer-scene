@@ -2260,3 +2260,14 @@ h1, h2, h3, h4 { margin: 0; font-family: var(--serif); font-weight: 500; letter-
   .sf-btn { flex: 1 1 100%; }
   .sp-preview { padding: 20px; }
 }
+
+/* ─── Studio promo (shown after a signup) ─────────────────────────────────── */
+.studio-promo {
+  margin: 18px 0 0;
+  font-family: var(--sans);
+  font-size: 0.92rem;
+  line-height: 1.5;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.studio-promo a { color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }

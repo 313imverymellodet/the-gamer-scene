@@ -4,6 +4,7 @@ import { useState, useEffect, useCallback } from 'react'
 import Link from 'next/link'
 import dynamic from 'next/dynamic'
 import { useSubscribe } from '@/lib/useSubscribe'
+import StudioPromo, { studioUrl } from '@/components/StudioPromo'
 import type { IssueData, CommentItem } from '@/types'
 
 function stripHtml(html: string) {
@@ -474,7 +475,7 @@ function Discussion({ data }: { data: IssueData }) {
 // ─── Subscribe Banner ─────────────────────────────────────────────────────────
 
 function SubscribeBanner() {
-  const { status, message, subscribe, notifyStarted } = useSubscribe()
+  const { status, message, subscribe, notifyStarted } = useSubscribe('home_banner')
   const [email, setEmail] = useState('')
   const [honeypot, setHoneypot] = useState('')
   const busy = status === 'loading'
@@ -501,6 +502,7 @@ function SubscribeBanner() {
               <div>
                 <strong>One more step.</strong>
                 <p>Check your inbox and confirm your subscription.</p>
+                <StudioPromo placement="home_signup" />
               </div>
             </div>
           ) : (
@@ -587,6 +589,7 @@ function Footer({ data }: { data: IssueData }) {
           <h4>Follow</h4>
           <ul>
             <li><Link href="/subscribe">The Weekly Drop</Link></li>
+            <li><a href={studioUrl('footer')}>Games by our editor</a></li>
           </ul>
         </div>
         <div className="colophon">

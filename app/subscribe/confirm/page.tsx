@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import SiteHeader from '@/components/SiteHeader'
 import TrackPageView from '@/components/TrackPageView'
+import StudioPromo from '@/components/StudioPromo'
 
 export const metadata: Metadata = {
   title: 'Check your inbox',
@@ -43,6 +44,8 @@ export default function SubscribeConfirmPage() {
               </li>
             </ul>
           </div>
+
+          <StudioPromo placement="confirm_page" />
 
           <p className="sp-signoff">
             <Link href="/">← Back to the latest issue</Link>

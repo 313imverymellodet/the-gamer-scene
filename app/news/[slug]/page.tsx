@@ -237,7 +237,7 @@ export default async function NewsArticlePage({
             color: 'var(--ink)',
           }}
         />
-        {bodyAfter && <InlineSubscribeCTA />}
+        {bodyAfter && <InlineSubscribeCTA placement="article_middle" />}
         {bodyAfter && (
           <div
             className="article-body"
@@ -252,6 +252,9 @@ export default async function NewsArticlePage({
         )}
 
         {/* Related articles */}
+        {/* Short pieces have no form in the middle, so they get one at the end. */}
+        {!bodyAfter && <InlineSubscribeCTA placement="article_end" />}
+
         <RelatedArticles items={related} heading="More From The Gamer Scene" />
 
         {/* Comments */}
